@@ -1,0 +1,146 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "c7403a84-5c10-4204-a2e8-c2c558ae5f06")
+	(paper "A4")
+	(lib_symbols)
+	(bus
+		(pts
+			(xy 80.01 93.98) (xy 114.3 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51993bba-a729-42bb-ad3a-7b4c0deb6000")
+	)
+	(label "I2C[1..2]"
+		(at 102.87 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bbbed5d9-9e16-4bcf-8976-d3f4a805a80c")
+	)
+	(sheet
+		(at 45.72 86.36)
+		(size 34.29 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9b3549e9-b789-40dd-9149-70800719019c")
+		(property "Sheetname" "RTC"
+			(at 45.72 85.6484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RTC.kicad_sch"
+			(at 45.72 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C" bidirectional
+			(at 80.01 93.98 0)
+			(uuid "2658854b-8ee5-43f9-80d0-2210847b6f41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sunrise-alarm"
+				(path "/c7403a84-5c10-4204-a2e8-c2c558ae5f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 85.09)
+		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e4b9f5fe-d01b-450e-9a62-86ada0716252")
+		(property "Sheetname" "MCU"
+			(at 114.3 84.3784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 114.3 111.0746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 114.3 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "I2C" bidirectional
+			(at 114.3 93.98 180)
+			(uuid "e7c3d2a7-d1f0-46dd-80c1-ac8c26e1ae1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "sunrise-alarm"
+				(path "/c7403a84-5c10-4204-a2e8-c2c558ae5f06"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

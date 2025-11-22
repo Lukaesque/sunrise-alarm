@@ -1,0 +1,117 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b3399162-db3c-4ff8-98f7-f905f2cfffa3")
+	(paper "A4")
+	(lib_symbols)
+	(bus_entry
+		(at 41.91 87.63)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52997e35-b598-4aa4-8f2a-f8ffbe8f18aa")
+	)
+	(bus_entry
+		(at 44.45 87.63)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8133eac-540e-41c6-873c-1a45653a0161")
+	)
+	(wire
+		(pts
+			(xy 46.99 90.17) (xy 52.07 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8fed31-ad76-4366-8e64-8c8d399bc09d")
+	)
+	(bus
+		(pts
+			(xy 41.91 87.63) (xy 44.45 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c30294-6cbe-402a-b722-276cb62c5fc7")
+	)
+	(bus
+		(pts
+			(xy 35.56 87.63) (xy 41.91 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7080a7-c208-419c-848d-809b41209862")
+	)
+	(wire
+		(pts
+			(xy 44.45 90.17) (xy 46.99 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71b8b529-225b-455f-93fb-622bb15d220d")
+	)
+	(wire
+		(pts
+			(xy 46.99 92.71) (xy 52.07 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3d0e70c-df50-41bb-8e55-43b22a5c1eba")
+	)
+	(label "I2C1"
+		(at 50.8 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10b8f9b6-3b22-401b-98b8-3b511b8b6539")
+	)
+	(label "I2C[1..2]"
+		(at 43.18 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "18199141-4d28-42db-a163-8d92c5386fef")
+	)
+	(label "I2C2"
+		(at 50.8 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a385d5b7-4756-47d4-8903-a4ed4036f48e")
+	)
+	(hierarchical_label "I2C"
+		(shape bidirectional)
+		(at 35.56 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b5534cd-01a9-422d-a95b-41b7da75fd7e")
+	)
+)
